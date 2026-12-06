@@ -2,8 +2,6 @@
 
 Minesweeper in Python, made as the final project for the Elementary Programming course at the University of Oulu (2024). You use the menu in the terminal and play the game in a graphics window drawn with the course's `sweeperlib` library.
 
-![Screenshot of a game](docs/screenshot.png)
-
 ## Features
 
 - Menu in the terminal: new game, view statistics, quit
